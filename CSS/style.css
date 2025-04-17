@@ -1,0 +1,15 @@
+h1{
+    text-align:center;
+    text-decoration:  wavy red underline;
+    letter-spacing: 2px;
+    font-family:arial;
+}
+
+h2{
+    font-weight:800;
+}
+
+P{
+    line-height:normal;
+    font-size:20px;
+}
